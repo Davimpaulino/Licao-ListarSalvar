@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "nome": "Davi Marques Paulino",
+    "email": "davimpaulino@aluno.cps.sp.gov.br"
+  },
+  {
+    "id": 2,
+    "nome": "Pedro Henrique",
+    "email": "Pedroazevedo@gmail.com"
+  },
+  {
+    "id": 3,
+    "nome": "João Miguel",
+    "email": "joaomiguel@gmail.com"
+  },
+  {
+    "id": 4,
+    "nome": "Otavio Barbieri",
+    "email": "Otaviobarbieri@gmail.com"
+  },
+  {
+    "id": 5,
+    "nome": "Alaf Rocha",
+    "email": "alaf.rocha@gmail.com"
+  }
+]
