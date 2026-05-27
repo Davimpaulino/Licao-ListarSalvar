@@ -2,7 +2,10 @@ const model = require('../models/categoriaModel');
 
 exports.index = (req, res) => {
     const categorias = model.listar();
-    res.render('categorias/index', {categorias});
+    res.render('categorias/index', {
+        categorias,
+        categoriaEditar:null
+    });
 };
 
 exports.salvar = (req ,res) => {
@@ -13,3 +16,24 @@ exports.salvar = (req ,res) => {
 
     res.redirect('/categorias')
 };
+
+exports.formEditar = (req, res) => {
+    const categorias = model.listar();
+    const categoriaEditar = model.buscarPorId(req.params.id);
+    res.render('categorias/index', {
+        categorias,
+        categoriaEditar
+    });
+}
+
+exports.editar = (req, res) => {
+    model.editar(req.params.id, {
+        nome: req.body.nome
+    });
+    res.redirect('/categorias');
+}
+
+exports.excluir = (req, res) => {
+    model.excluir(req.params.id);
+    res.redirect('/categorias');
+}

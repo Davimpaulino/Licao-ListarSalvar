@@ -17,6 +17,8 @@ const fornecedorRoutes = require("./routes/fornecedorRoutes");
 app.use("/fornecedores", fornecedorRoutes);
 const clientesRoutes = require("./routes/clientesRoutes");
 app.use("/clientes", clientesRoutes);
+const funcionarioRoutes = require("./routes/funcionarioRoutes");
+app.use("/funcionarios", funcionarioRoutes);
 
 // 🔥 INDEX PRINCIPAL
 app.get("/", (req, res) => {

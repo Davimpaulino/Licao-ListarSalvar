@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome": "Robervaldo Silva",
+    "email": "Vinicius.Silva@gmail.com",
+    "cargo": "Secretário"
+  },
+  {
+    "id": 2,
+    "nome": "Jarbas dos Santos",
+    "email": "jarbas.santos@gmail.com",
+    "cargo": "Gerente de logistica"
+  },
+  {
+    "id": 3,
+    "nome": "Valmir Carvalho",
+    "email": "Valmir.carvalho@gmail.com",
+    "cargo": "Segurança"
+  },
+  {
+    "id": 4,
+    "nome": "Valdeir Vasconcelos",
+    "email": "Valdeir.Vasco@gmail.com",
+    "cargo": "Porteiro"
+  }
+]

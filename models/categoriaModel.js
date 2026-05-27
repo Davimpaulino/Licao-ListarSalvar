@@ -37,10 +37,30 @@ function salvar(categoria){
     salvarDados(categorias);
 }
 
+function buscarPorId(id) {
+    const categorias = lerDados();
+    return categorias.find(c => c.id == id);
+}
+
+function editar(id, novaCategoria) {
+    const categorias = lerDados();
+    const index = categorias.findIndex(c => c.id == id);
+    categorias[index].nome = novaCategoria.nome;
+    salvarDados(categorias);
+}
+
+function excluir(id) {
+    const categorias = lerDados();
+    const novaLista = categorias.filter(c => c.id != id);
+    salvarDados(novaLista);
+}
 
 
 
 module.exports = {
     listar,
-    salvar
+    salvar,
+    buscarPorId,
+    editar,
+    excluir
 };

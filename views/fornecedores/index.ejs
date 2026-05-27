@@ -20,21 +20,29 @@
         <div class="card shadow-sm mb-4">
             <div class="card-body">
 
-                <h5 class="mb-3">➕ Novo Fornecedor</h5>
+                <h5 class="mb-3"><%= fornecedorEditar ? '✏️ Editar' : '➕ Novo' %> Fornecedor</h5>
 
-                <form action="/fornecedores/salvar" method="POST">
+                <form action="<%= fornecedorEditar ? '/fornecedores/editar/' + fornecedorEditar.id : '/fornecedores/salvar' %>" method="POST">
 
                     <div class="mb-3">
                         <label class="form-label">Nome</label>
-                        <input type="text" name="nome" class="form-control form-control-lg" required>
+                        <input type="text" name="nome" class="form-control form-control-lg" required value="<%= fornecedorEditar ? fornecedorEditar.nome : '' %>">
                     </div>
                     <div class="mb-3">
                         <label class="form-label">CNPJ</label>
-                        <input type="text" name="cnpj" class="form-control form-control-lg" required>
+                        <input type="text" name="cnpj" class="form-control form-control-lg" required value="<%= fornecedorEditar ? fornecedorEditar.cnpj : '' %>">
                     </div>
 
                     <div class="d-grid">
-                        <button class="btn btn-primary">Salvar</button>
+                        <button class="btn btn-<%= fornecedorEditar ? 'success' : 'primary' %>">
+                            <%= fornecedorEditar ? 'Atualizar' : 'Salvar' %>
+                        </button>
+
+                        <% if(fornecedorEditar){ %>
+                            <a href="/fornecedores" class="btn btn-secondary mt-2">
+                                Cancelar
+                            </a>
+                        <% } %>
                     </div>
 
                 </form>

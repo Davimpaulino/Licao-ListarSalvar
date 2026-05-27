@@ -1,27 +1,27 @@
 [
   {
     "id": 1,
-    "nome": "Davi Marques Paulino",
-    "email": "davimpaulino@aluno.cps.sp.gov.br"
+    "nome": "Davi Paulino",
+    "email": "davi.paulino@aluno.cps.sp.gov.br"
   },
   {
     "id": 2,
     "nome": "Pedro Henrique",
-    "email": "Pedroazevedo@gmail.com"
+    "email": "Pedro.azevedo@gmail.com"
   },
   {
     "id": 3,
     "nome": "João Miguel",
-    "email": "joaomiguel@gmail.com"
+    "email": "joao.miguel@gmail.com"
   },
   {
     "id": 4,
-    "nome": "Otavio Barbieri",
-    "email": "Otaviobarbieri@gmail.com"
+    "nome": "Alaf Rocha",
+    "email": "alaf.rocha@gmail.com"
   },
   {
     "id": 5,
-    "nome": "Alaf Rocha",
-    "email": "alaf.rocha@gmail.com"
+    "nome": "Otávio Barbieri",
+    "email": "OtavioBarbieri@gmail.com"
   }
 ]

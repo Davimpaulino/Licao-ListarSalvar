@@ -37,10 +37,31 @@ function salvar(fornecedor){
     salvarDados(fornecedores);
 }
 
+function buscarPorId(id){
+    const fornecedores = lerDados();
+    return fornecedores.find(c => c.id == id)
+}
+
+function editar(id, novoFornecedor){
+    const fornecedores = lerDados();
+    const index = fornecedores.findIndex(c => c.id == id)
+    fornecedores[index].nome = novoFornecedor.nome;
+    fornecedores[index].cnpj = novoFornecedor.cnpj;
+    salvarDados(fornecedores)
+}
+
+function excluir(id){
+    const fornecedores = lerDados();
+    const novaLista = fornecedores.filter(c => c.id != id);
+    salvarDados(novaLista);
+}
 
 
 
 module.exports = {
     listar,
-    salvar
+    salvar,
+    buscarPorId,
+    editar,
+    excluir
 };
